@@ -1,0 +1,5 @@
+MantOS NameFlow - How to Use
+
+1. Browse Target Folder (.jpg/.jpeg/.png).
+2. Enter Prefix Name.
+3. Click Rename Images.
